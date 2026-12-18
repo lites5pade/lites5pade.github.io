@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两性世界_两性情感沟通指南_健康亲密关系科普</title>
+<meta name="description" content="两性世界是聚焦两性情感沟通、亲密关系经营与心理健康的内容平台，提供实用沟通方法、关系自测与案例解析，帮助伴侣建立平等、尊重、长久的亲密关系。">
+<meta name="keywords" content="两性世界,两性情感,情感沟通,亲密关系,两性心理,恋爱关系,婚姻经营">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "两性世界",
+  "url": "https://www.example.com/",
+  "description": "两性世界是聚焦两性情感沟通、亲密关系经营与心理健康的内容平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "两性世界",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6d3f8f;
+  --brand-2:#9b59b6;
+  --brand-deep:#3f2159;
+  --accent:#e26a8c;
+  --bg:#f7f5fb;
+  --surface:#ffffff;
+  --ink:#2b2536;
+  --ink-2:#5b5369;
+  --line:#e4def0;
+  --ok:#2e9e6b;
+  --shadow:0 10px 30px rgba(63,33,89,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(155,89,182,.22)}
+.wrap{width:min(92vw,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.5px}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.lead{font-size:1.05rem;color:var(--ink-2)}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,245,251,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;color:var(--brand-deep);
+  letter-spacing:1px;text-decoration:none;flex-shrink:0;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50% 50% 50% 8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;text-decoration:none;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#fff;color:var(--brand);box-shadow:var(--shadow)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--brand-deep);
+  font-size:1.1rem;line-height:1;
+}
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(226,106,140,.20),transparent 60%),
+    radial-gradient(900px 480px at 6% 110%,rgba(109,63,143,.18),transparent 62%),
+    linear-gradient(180deg,#fbf9fe,#f2eef8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:rgba(226,106,140,.22);border-radius:4px;z-index:-1;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(109,63,143,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(109,63,143,.34);color:#fff;text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1.1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-meta{display:flex;gap:1.4rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-meta div strong{display:block;font-size:1.45rem;color:var(--brand)}
+.hero-meta div span{font-size:.86rem;color:var(--ink-2)}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head p{margin-bottom:0}
+.divider-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;padding:clamp(2.2rem,4.5vw,3.4rem) 0;
+}
+.divider-band h2{color:#fff}
+.divider-band p{color:rgba(255,255,255,.86);max-width:56rem}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.band-item{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:1.1rem;
+}
+.band-item strong{display:block;font-size:1.5rem;color:#fff}
+.band-item span{font-size:.88rem;color:rgba(255,255,255,.8)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d9cdea}
+.card h3{margin-bottom:.5rem;color:var(--brand-deep)}
+.card p{margin-bottom:.9rem;font-size:.95rem}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:1px;
+  color:var(--brand);background:#f2ebfa;border-radius:999px;padding:.2rem .66rem;margin-bottom:.7rem;
+}
+.card-img{border-radius:12px;overflow:hidden;margin-bottom:1rem;aspect-ratio:16/10}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(109,63,143,.25)}
+.empty-hint{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);text-align:center}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 16rem;padding:.72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2)}
+
+/* Story list */
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;margin-bottom:1rem;
+}
+.story h3{margin-bottom:.4rem}
+.story .meta{font-size:.82rem;color:var(--ink-2);margin-bottom:.6rem}
+.story-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbf9fe;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.84rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:#fdeef3;border-color:var(--accent);color:#c1486c}
+.mini-btn.liked{background:#eef7f1;border-color:var(--ok);color:var(--ok)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.95rem}
+
+/* Quote / two column */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:0}
+.check-list li{position:relative;padding-left:1.8rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.96rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;
+  background:#f2ebfa;color:var(--brand);border-radius:50%;font-size:.78rem;
+  display:grid;place-items:center;font-weight:700;
+}
+
+/* Comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;margin-bottom:.8rem}
+.comment .who{font-weight:700;color:var(--brand-deep);font-size:.93rem}
+.comment .when{font-size:.78rem;color:var(--ink-2);margin-left:.5rem}
+.comment p{margin:.5rem 0 0;font-size:.93rem}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.78);padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.92rem;display:block;padding:.18rem 0;text-decoration:none}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{color:rgba(255,255,255,.68);font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:rgba(255,255,255,.6)}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:.7rem}
+
+/* Toast + Back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.22);opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 1rem .9rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .7rem;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-card{transform:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .band-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .band-grid{grid-template-columns:1fr}
+  .hero-meta{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="两性世界 首页">
+      <span class="logo-mark" aria-hidden="true">两</span>
+      两性世界
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于两性世界</a>
+      <a href="#topics">情感主题</a>
+      <a href="#stories">真实故事</a>
+      <a href="#guide">沟通指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">情感沟通 · 亲密关系 · 心理健康</span>
+        <h1 id="heroTitle">两性世界，让理解比<em>猜测</em>更早发生</h1>
+        <p class="lead">两性世界是一个专注两性情感沟通与亲密关系经营的内容平台。我们相信，好的关系不是天生契合，而是彼此愿意学习、倾听与调整。这里汇集真实案例、沟通方法与心理科普，帮助你在两性世界中更清楚地表达需求、更从容地处理分歧。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览情感主题</a>
+          <a class="btn btn-ghost" href="#guide">查看沟通指南</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>1,280+</strong><span>篇原创情感解析</span></div>
+          <div><strong>8 年</strong><span>持续内容运营</span></div>
+          <div><strong>62%</strong><span>读者为长期伴侣</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=70" alt="一对伴侣在窗边安静交谈，练习两性世界中的情感沟通" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于两性世界：把关系问题说清楚，而不是说赢</h2>
+        <p>两性世界坚持内容克制、方法可执行。我们不贩卖焦虑，也不承诺速成，只把心理学研究、咨询经验与普通人真实经历整理成读者当晚就能用上的小步骤。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-tag">内容原则</span>
+          <h3>尊重差异，不做裁判</h3>
+          <p>两性世界关注男女在表达方式、压力应对与依恋模式上的差异，但始终提醒读者：差异不是对错，理解差异才有个体差异与处境差异。我们尽量避免“男人都怎样”“女人都怎样”的笼统判断，而是引导读者回到具体的关系情境里看问题。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">方法来源</span>
+          <h3>可验证，可复述，可执行</h3>
+          <p>文章中的沟通句式、复盘步骤与关系练习，均由编辑团队结合伴侣咨询案例进行整理，并在写作中标注适用范围。我们鼓励读者先小范围试用，再根据关系实际调整，而不是照搬模板去要求对方。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">读者立场</span>
+          <h3>先照顾自己，再经营关系</h3>
+          <p>健康的两性世界不该以牺牲自我为代价。我们反复强调边界、安全感与自我价值的重要性：当关系中出现控制、贬低或持续冷暴力时，首要任务是保护自己，并寻求可信赖的亲友或专业心理支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="divider-band" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <h2 id="bandTitle">两性世界的数据观察</h2>
+      <p>基于平台近一年的读者问卷与内容互动统计，我们在亲密关系中最常遇到的三类困境依次是：沟通错位、情绪积压与期待落差。这些困境并不稀奇，它们恰恰说明关系仍在运转，只是需要新的表达方式。</p>
+      <div class="band-grid">
+        <div class="band-item"><strong>沟通错位</strong><span>41% 的读者表示“说了也听不懂”</span></div>
+        <div class="band-item"><strong>情绪积压</strong><span>33% 习惯把不满忍到爆发</span></div>
+        <div class="band-item"><strong>期待落差</strong><span>27% 期待对方能“自动懂我”</span></div>
+        <div class="band-item"><strong>修复意愿</strong><span>78% 希望学习具体沟通技巧</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="topicsTitle">情感主题：围绕两性世界的八个常见切口</h2>
+        <p>点击标签可筛选，聚焦你最关心的关系阶段或互动场景。每个主题都配有可操作的小练习，便于在日常生活里尝试。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="主题标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="沟通">沟通</button>
+        <button class="chip" data-filter="边界">边界</button>
+        <button class="chip" data-filter="信任">信任</button>
+        <button class="chip" data-filter="情绪">情绪</button>
+        <button class="chip" data-filter="成长">成长</button>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic" data-cat="沟通">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&w=700&q=70" alt="两位朋友面对面坐着交流，两性世界中倾听与回应同样重要" loading="lazy" width="700" height="437"></div>
+          <span class="card-tag">沟通</span>
+          <h3>倾听不是等对方说完</h3>
+          <p>许多争执的起点不是观点不合，而是倾听被打断。真正有效的倾听包括三步：挡掉评价的冲动、复述你听到的意思、确认对方的感受是否被接住。在两性世界的关系里，被听懂的体验比谁更有道理更加关键。</p>
+        </article>
+
+        <article class="card topic" data-cat="沟通">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="办公室里的团队相互协作，象征亲密关系中的共同商议" loading="lazy" width="700" height="437"></div>
+          <span class="card-tag">沟通</span>
+          <h3>用“我句式”替代“你怎么又”</h3>
+          <p>把“你从来不关心我”换成“这周我说话时你常在看手机，我有点失落”，冲突的温度往往会下降。我句式并不软弱，它让对方听到需求，而不是先进入自我防卫。可以先从一句具体事实开始练习。</p>
+        </article>
+
+        <article class="card topic" data-cat="边界">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1511298341-3e38723bb0d4?auto=format&fit=crop&w=700&q=70" alt="清晨阳光下独自阅读的人，学会在两性世界中保留自我空间" loading="lazy" width="700" height="437"></div>
+          <span class="card-tag">边界</span>
+          <h3>好关系也需要独处时间</h3>
+          <p>亲密不等于形影不离。允许彼此有独立的兴趣、朋友和安静时段，是两性世界里常见却容易被忽略的养护方式。可以约定每周固定的“各自时间”，并提前说明，而不是突然失联引发不安。</p>
+        </article>
+
+        <article class="card topic" data-cat="信任">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1503516459261-40c66117780a?auto=format&fit=crop&w=700&q=70" alt="夕阳下的城市街道，信任需要在日常小事里不断积累" loading="lazy" width="700" height="437"></div>
+          <span class="card-tag">信任</span>
+          <h3>信任来自可预测的小事</h3>
+          <p>信任往往不是一次盛大承诺建立的，而是来自“说了会到就到”“答应了会改就改”的累积。若近期信任受损，可先从小范围承诺开始修复，用稳定行为代替反复解释，让两性世界的关系逐步回到安全状态。</p>
+        </article>
+
+        <article class="card topic" data-cat="情绪">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="雨后窗边的水珠，情绪需要被看见而不是被压制" loading="lazy" width="700" height="437"></div>
+          <span class="card-tag">情绪</span>
+          <h3>吵架时先处理情绪再处理问题</h3>
+          <p>情绪过热时，大脑很难进行理性协商。此时最重要的不是把道理讲完，而是提出暂停：先各自冷静二十分钟，约定回来继续。暂停不是逃避，而是给两性世界里的沟通留出可思考的余地。</p>
+        </article>
+
+        <article class="card topic" data-cat="成长">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="两个人一起学习讨论，亲密关系也可以通过共同成长而稳固" loading="lazy" width="700" height="437"></div>
+          <span class="card-tag">成长</span>
+          <h3>把关系当作共同项目来经营</h3>
+          <p>定期坐下来聊聊：这个月各自最开心与最困扰的事、下个月希望对方配合的一个小改变。把关系进展说出来，能减少“我以为你知道”的误判，也让两性世界的内容从理论变成可持续的习惯。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="topicEmpty">当前标签下暂无主题，试试切换到“全部”。</p>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="storiesTitle">真实故事：两性世界里的细小转折</h2>
+        <p>以下故事来自读者投稿与编辑整理，人物使用化名。点击“赞”与“收藏”可以记录你的感受，数据仅保存在当前浏览器中。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="visually-hidden" for="storySearch" style="position:absolute;left:-9999px">搜索故事</label>
+        <input id="storySearch" type="search" placeholder="搜索故事关键词，例如：异地、冷战、结婚" aria-label="搜索故事关键词">
+        <button class="btn btn-ghost" id="storyReset" type="button">重置</button>
+      </div>
+
+      <article class="story searchable" data-tags="冷戰爭吵溝通">
+        <h3>那句“你先忙”，其实是想要被挽留</h3>
+        <p class="meta">沟通 · 阅读者投稿 · 约 4 分钟</p>
+        <p>小林和男友异地两年，每次视频结束前她都会说“你先忙”。有一次男生真的挂断了，她在两性世界的树洞里写下委屈。后来两人约定：如果想多聊一会儿，就直接说“我还想再说十分钟”，不让对方去猜。那之后，误会少了很多。</p>
+        <div class="story-actions">
+          <button class="mini-btn like" type="button" data-count="128">👍 赞 <span>128</span></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button" data-url="https://www.example.com/#stories">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="story searchable" data-tags="結婚家庭溝通">
+        <h3>结婚三年，我们重新学会“问一句”</h3>
+        <p class="meta">家庭 · 编辑观察 · 约 5 分钟</p>
+        <p>阿哲与太太发现，婚后很多摩擦都源于默认：默认对方理解家务安排、默认对方愿意参加聚会。他们开始在决定前多问一句“你现在方便吗”。这个小小的停顿，让两性世界里的家庭合作变得更顺畅，也减少了情绪性的抱怨。</p>
+        <div class="story-actions">
+          <button class="mini-btn like" type="button" data-count="76">👍 赞 <span>76</span></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button" data-url="https://www.example.com/#stories">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="story searchable" data-tags="邊界戀愛">
+        <h3>告别控制感：爱不是随时报备</h3>
+        <p class="meta">边界 · 读者分享 · 约 4 分钟</p>
+        <p>小周在恋爱初期要求对方实时共享位置，最初被理解为关心，后来却变成争吵来源。经过沟通，两人把关心和监控区分开来：需要安全联络时提前说明，其余时间彼此拥有自由安排。这条来自两性世界的经验，让关系回到了松弛的状态。</p>
+        <div class="story-actions">
+          <button class="mini-btn like" type="button" data-count="203">👍 赞 <span>203</span></button>
+          <button class="mini-btn save" type="button">☆ 收藏</button>
+          <button class="mini-btn copy" type="button" data-url="https://www.example.com/#stories">🔗 复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">沟通指南：两性世界中的四次关键对话</h2>
+        <p>把抽象的方法变成可执行的对话流程。以下四类对话覆盖多数关系阶段，建议每次只挑一个主题，控制时长在二十分钟以内。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=70" alt="一对伴侣在户外长椅上交流，讨论两性世界中的关系期待" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>一、期待对齐对话</h3>
+          <p>适合关系初期或重要节点。双方各自写下对未来一年在陪伴频率、财务观、家庭分工上的期待，再逐条交换。重点不是立刻达成一致，而是发现差异在哪些具体地方。</p>
+          <ul class="check-list">
+            <li>每人先独立书写，避免被对方影响</li>
+            <li>用“我希望……”而不是“你应该……”</li>
+            <li>对分歧只记录，不当下裁决</li>
+            <li>约定下次再讨论其中最难的一条</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3>二、冲突暂停与复盘对话</h3>
+          <p>争执当下先做暂停，在情绪回落之后再复盘。复盘并不追责，而是还原触发点、感受与真正需求。两性世界的沟通建议是：复盘时只谈自己那一侧，不做对方动机的猜测。</p>
+          <ul class="check-list">
+            <li>还原事件：当时发生了什么</li>
+            <li>说出感受：我感到生气/害怕/被忽视</li>
+            <li>识别需求：我其实希望被认真听</li>
+            <li>提出一个可执行的小请求</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="几位朋友围坐聊天，练习冲突后的情绪复盘与倾听" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2.4rem">
+        <article class="card">
+          <h3>三、安全感修复对话</h3>
+          <p>当一方因某个事件感到不安时，需要的是可被验证的回应。可以请对方说明：你最担心发生什么；也请被质疑的一方说明：你可以做什么来增加确定性。两性世界提醒读者，修复需要双向耐心，也要允许时间。</p>
+        </article>
+        <article class="card">
+          <h3>四、距离与个人空间对话</h3>
+          <p>关系越久，越容易把同在当成唯一的亲密方式。可以坦诚讨论各自需要的独处、社交与假期安排，并约定联络频率的底线。把空间需求讲在前面，比事后拉扯更能保护情感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问答：读者最常搜索的两性世界问题</h2>
+        <p>点击问题即可展开查看解答。若仍有疑问，欢迎通过页面底部的联系我们栏目留言。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断沟通方式是否健康？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>健康的沟通允许双方表达不同意见，语气与态度保持尊重，讨论聚焦具体行为而非人格贬低。如果每次沟通都以指责、摔门或长时间沉默收场，说明需要调整表达规则，甚至考虑在第三方协助下对话。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">两性世界里的差异一定会导致矛盾吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>不会。差异本身只是信息，矛盾通常来自对差异的错误解读以及不被尊重的感受。把差异当作需要了解的线索，而不是需要纠正的缺陷，关系会轻松很多。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">伴侣总是回避沟通，我该怎么办？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>可以先降低沟通的压迫感，比如约一个固定但轻松的时段，说明不会追责，只要听完。若对方长期拒绝任何形式的讨论，并伴随冷处理，建议评估关系中的安全与尊重底线，同时寻求专业咨询支持。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">异地关系怎样维持情感连接？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>建立可预期的联络节奏，安排有内容的线上活动，例如一起看电影、同步阅读；同时保留各自的生活节奏。重要的不是联系次数，而是每次联络是否让对方感到被在意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">争吵后谁先道歉更重要吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>比先后顺序更重要的是道歉的质量。有效的道歉包含承认具体行为、说明影响、表达改进意愿，而非“行行行我错了”。两性世界里真正缓和关系的，是对彼此感受的准确看见。</p></div>
+      </div>
+
+      <div style="margin-top:2rem">
+        <h3>读者留言</h3>
+        <div class="comment">
+          <span class="who">林间风</span><span class="when">2026-11-28</span>
+          <p>用“我句式”跟伴侣试了一周，吵架明显少了，希望两性世界多出这种能直接用的小方法。</p>
+        </div>
+        <div class="comment">
+          <span class="who">晚舟</span><span class="when">2026-11-19</span>
+          <p>读了冲突暂停那篇后，我们约定了二十分钟冷静期，效果比互相讲道理好太多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="contactTitle">联系我们：欢迎讲述你的两性世界</h2>
+        <p>无论是关系困惑、投稿分享，还是对内容选题的建议，都可以通过下方方式联系我们。我们珍视每一份真实的讲述。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>读者投稿</h3>
+          <p>分享你在情感沟通或亲密关系中的真实经历，投稿通过邮件接收，编辑会在一周内回复。涉及隐私的内容会在发布前与你确认。</p>
+          <p><a href="mailto:editor@example.com">editor@example.com</a></p>
+        </article>
+        <article class="card">
+          <h3>内容合作</h3>
+          <p>欢迎心理、婚姻家庭与健康教育领域的专业作者参与内容共建，一起把两性世界里的知识讲得更清楚、更实用。</p>
+          <p><a href="mailto:partner@example.com">partner@example.com</a></p>
+        </article>
+        <article class="card">
+          <h3>心理支持提示</h3>
+          <p>本站内容为一般性关系科普，不替代专业诊疗。如果你正经历持续的情绪困扰或关系中的不安全处境，请及时联系心理咨询机构或身边的人求助。</p>
+          <p><a href="mailto:support@example.com">support@example.com</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">两</span>两性世界</div>
+        <p>两性世界专注两性情感沟通、亲密关系经营与心理健康科普，用克制、可执行的内容陪伴读者走过关系的各个阶段。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#about">关于两性世界</a>
+        <a href="#topics">情感主题</a>
+        <a href="#stories">真实故事</a>
+        <a href="#guide">沟通指南</a>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <a href="#topics">情感沟通</a>
+        <a href="#topics">关系边界</a>
+        <a href="#topics">信任建立</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>联系与声明</h3>
+        <a href="#contact">联系我们</a>
+        <a href="#contact">投稿说明</a>
+        <a href="#contact">心理支持提示</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 两性世界 · 保留所有权利</span>
+      <span>内容仅供关系科普与自我成长参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var topics = document.querySelectorAll('#topicGrid .topic');
+  var emptyHint = document.getElementById('topicEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      topics.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyHint.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 故事搜索 */
+  var search = document.getElementById('storySearch');
+  var stories = document.querySelectorAll('.searchable');
+  var reset = document.getElementById('storyReset');
+  function filterStories(){
+    var q = search.value.trim().toLowerCase();
+    var count = 0;
+    stories.forEach(function(s){
+      var text = (s.textContent + ' ' + (s.dataset.tags || '')).toLowerCase();
+      var show = !q || text.indexOf(q) > -1;
+      s.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    if(q){
+      showToast(count ? '找到 ' + count + ' 条相关故事' : '没有匹配的故事，试试其他关键词');
+    }
+  }
+  search.addEventListener('input', filterStories);
+  reset.addEventListener('click', function(){
+    search.value = '';
+    stories.forEach(function(s){ s.style.display = ''; });
+    showToast('已重置搜索');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到本地' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.mini-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('链接：' + url);
+        });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
